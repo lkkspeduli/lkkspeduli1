@@ -1,0 +1,1 @@
+# lkkspeduli1
